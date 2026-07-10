@@ -1,0 +1,9 @@
+text,sentiment,compound,positive,neutral,negative
+I absolutely love this product! It exceeded all my expectations.,Positive,0.6989,0.347,0.653,0.0
+This is the worst purchase I have ever made. Totally disappointed.,Negative,-0.8173,0.0,0.546,0.454
+The delivery was on time and the packaging was okay.,Positive,0.2263,0.174,0.826,0.0
+"Customer service was rude and unhelpful, very frustrating experience.",Negative,-0.7346,0.0,0.531,0.469
+"Great quality for the price, I would definitely buy again!",Positive,0.7959,0.47,0.53,0.0
+"It's fine, nothing special but does the job.",Negative,-0.059,0.155,0.665,0.18
+Absolutely fantastic! Highly recommend to everyone.,Positive,0.8043,0.644,0.356,0.0
+Terrible. It broke after just two days of use.,Negative,-0.7096,0.0,0.543,0.457

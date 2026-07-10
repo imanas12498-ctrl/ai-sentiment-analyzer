@@ -1,0 +1,57 @@
+=== AI Sentiment Analyzer - Demo Run ===
+
+Text: I absolutely love this product! It exceeded all my expectations.
+  Sentiment : Positive
+  Compound  : 0.699
+  Pos/Neu/Neg: 0.35 / 0.65 / 0.00
+
+Text: This is the worst purchase I have ever made. Totally disappointed.
+  Sentiment : Negative
+  Compound  : -0.817
+  Pos/Neu/Neg: 0.00 / 0.55 / 0.45
+
+Text: The delivery was on time and the packaging was okay.
+  Sentiment : Positive
+  Compound  : 0.226
+  Pos/Neu/Neg: 0.17 / 0.83 / 0.00
+
+Text: Customer service was rude and unhelpful, very frustrating experience.
+  Sentiment : Negative
+  Compound  : -0.735
+  Pos/Neu/Neg: 0.00 / 0.53 / 0.47
+
+Text: Great quality for the price, I would definitely buy again!
+  Sentiment : Positive
+  Compound  : 0.796
+  Pos/Neu/Neg: 0.47 / 0.53 / 0.00
+
+Text: It's fine, nothing special but does the job.
+  Sentiment : Negative
+  Compound  : -0.059
+  Pos/Neu/Neg: 0.15 / 0.67 / 0.18
+
+Text: Absolutely fantastic! Highly recommend to everyone.
+  Sentiment : Positive
+  Compound  : 0.804
+  Pos/Neu/Neg: 0.64 / 0.36 / 0.00
+
+Text: Terrible. It broke after just two days of use.
+  Sentiment : Negative
+  Compound  : -0.710
+  Pos/Neu/Neg: 0.00 / 0.54 / 0.46
+
+📊 Sentiment distribution chart saved to sentiment_distribution.png
+
+🔑 Top Keywords Across All Texts:
+  absolutely: 2
+  love: 1
+  product: 1
+  exceeded: 1
+  all: 1
+  expectations: 1
+  worst: 1
+  purchase: 1
+  ever: 1
+  made: 1
+
+📁 Demo results saved to demo_sentiment_results.csv
